@@ -1,0 +1,22 @@
+*{box-sizing:border-box}
+body{margin:auto;max-width:1240px;padding:0 4vw 4rem;font:16px/1.55 system-ui,sans-serif;background:#fbf6ea;color:#392a21}
+header,nav,.brand{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+header{padding:1rem 0;border-bottom:1px solid #c1ae90;justify-content:space-between}
+.brand,h1,h4{font:700 1.65rem Georgia,serif;text-decoration:none;color:#392a21;margin:.5rem 0}
+a{color:#853c20}
+nav{gap:.35rem;margin:1rem 0}
+nav a,button,.btn{display:inline-block;padding:.55rem .95rem;border-radius:.48rem;text-decoration:none}
+nav a:hover,nav a[aria-current],button,.btn{color:white;background:#2e4731}
+button,.btn{font:inherit;cursor:pointer;border:0;min-width:max-content;margin-right:.35rem}
+button:hover,.btn:hover{background:#1a3328}
+.btn-danger{background:#873724}
+.card{padding:clamp(12px,2.5vw,30px);margin:1rem 0;background:#fffefa;border:1px solid #dacbb6;border-radius:1rem}
+.login{max-width:410px;display:grid;gap:1.2rem;margin:8vh auto}
+input,select,textarea{font:inherit;border:1px solid #a99277;background:white;border-radius:.35rem;padding:.5rem;max-width:100%}
+.login input,.login select{display:block;width:100%;margin-top:.4rem}
+.table-responsive{overflow:auto;padding:1rem 0}
+table{border-collapse:collapse;width:100%;text-align:left}
+th,td{padding:.65rem;border-bottom:1px solid #eadccd;vertical-align:middle}
+table input:not([type=checkbox]),table select{min-width:130px}
+img{max-width:100%;object-fit:contain}
+[role=alert]{color:#873724}
